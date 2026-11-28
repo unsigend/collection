@@ -98,4 +98,4 @@ extern bool dict_iter_done(struct dict_iter *iter);
 extern struct dict_node *dict_iter_node(struct dict_iter *iter);
 extern struct dict_pair *dict_iter_get(struct dict_iter *iter);
 
-#endif
+#endif /* _DICT_H */

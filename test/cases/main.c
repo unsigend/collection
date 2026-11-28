@@ -22,6 +22,7 @@ extern UTEST_SUITE(hash);
 extern UTEST_SUITE(dict);
 extern UTEST_SUITE(set);
 extern UTEST_SUITE(heap);
+extern UTEST_SUITE(skiplist);
 
 int main(int argc, char *argv[])
 {
@@ -41,6 +42,7 @@ int main(int argc, char *argv[])
     UTEST_ADDSUITE(dict);
     UTEST_ADDSUITE(set);
     UTEST_ADDSUITE(heap);
+    UTEST_ADDSUITE(skiplist);
 
     for (int i = 1; i < argc; i++) {
         if (strncmp(argv[i], "-j", 2) == 0) {

@@ -47,4 +47,4 @@ extern int heap_push(struct heap *h, const void *ele);
 extern int heap_pop(struct heap *h, void *ele);
 extern int heap_dup(struct heap *h, struct heap *dup);
 
-#endif
+#endif /* _HEAP_H */

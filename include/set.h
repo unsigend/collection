@@ -47,4 +47,4 @@ extern void set_iter_next(struct set_iter *iter);
 extern bool set_iter_done(struct set_iter *iter);
 extern void *set_iter_get(struct set_iter *iter);
 
-#endif
+#endif /* _SET_H */

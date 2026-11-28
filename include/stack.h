@@ -43,4 +43,4 @@ extern int stack_push(struct stack *s, const void *ele);
 extern int stack_pop(struct stack *s, void *ele);
 extern int stack_peek(struct stack *s, void *ele);
 
-#endif
+#endif /* _STACK_H */

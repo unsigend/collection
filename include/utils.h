@@ -22,4 +22,4 @@
 
 extern void swap(void *lhs, void *rhs, size_t size);
 
-#endif
+#endif /* _UTILS_H */

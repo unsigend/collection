@@ -45,4 +45,4 @@ extern void *queue_front(struct queue *q);
 extern int queue_push(struct queue *q, const void *ele);
 extern int queue_pop(struct queue *q, void *ele);
 
-#endif
+#endif /* _QUEUE_H */
